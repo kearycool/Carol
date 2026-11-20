@@ -9,6 +9,7 @@
 # TOTAL: 57
 payload:
   - DOMAIN-KEYWORD,lilyemby
+  - DOMAIN-SUFFIX,lilyemby.app
   - DOMAIN-SUFFIX,lilyya.app
   - DOMAIN-SUFFIX,lilyya.top
   - DOMAIN-SUFFIX,lilyemby.com
