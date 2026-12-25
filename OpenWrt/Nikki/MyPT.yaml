@@ -6,8 +6,9 @@
 # DOMAIN-KEYWORD: 3
 # DOMAIN-SUFFIX: 45
 # PROCESS-NAME: 1
-# TOTAL: 52
+# TOTAL: 53
 payload:
+  - DOMAIN-SUFFIX,hdwing.org
   - DOMAIN-SUFFIX,m-team.cc
   - DOMAIN-SUFFIX,m-team.io
   - DOMAIN-SUFFIX,totheglory.im
